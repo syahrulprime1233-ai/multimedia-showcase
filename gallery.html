@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Taman Negara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Taman Negara Virtual Tour</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="credits.html">Credits</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Media Gallery</h2>
+
+    <div class="media-grid">
+      
+      <!-- VIDEO DENGAN POSTER -->
+      <section class="card">
+        <h3>🎥 Our Video Tour</h3>
+        <!-- Anda perlu masukkan fail video ke dalam folder media/video -->
+        <video controls poster="media/video/poster.jpg">
+          <source src="media/video/taman-negara.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p style="margin-top: 10px;">Short tour of Taman Negara's highlights.</p>
+      </section>
+
+      <!-- YOUTUBE IFRAME -->
+      <section class="card">
+        <h3>▶️ YouTube: Taman Negara Documentary</h3>
+        <!-- Tukar VIDEO_ID_HERE dengan ID video YouTube sebenar -->
+        <iframe height="315"
+          src="https://www.youtube.com/embed/VIDEO_ID_HERE"
+          title="Taman Negara Documentary"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DIIP 2414 Group Project | Media sources in Credits page</p>
+  </footer>
+
+</body>
+</html>

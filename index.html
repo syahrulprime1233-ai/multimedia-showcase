@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Taman Negara Virtual Tour</title>
+  <!-- Link ke fail CSS yang anda dah buat tadi -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER & NAVIGASI -->
+  <header>
+    <h1>Taman Negara Virtual Tour</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="credits.html">Credits</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- KANDUNGAN UTAMA -->
+  <main>
+    <!-- Gambar Hero (Latar belakang) -->
+    <section class="hero" style="background-image: url('media/images/hero.jpg');">
+      <h2>Explore the Oldest Rainforest in the World</h2>
+    </section>
+
+    <section class="card">
+      <h3>Welcome</h3>
+      <p>Experience the beauty of Taman Negara through our multimedia showcase. 
+      Listen to the sounds of the rainforest, watch our video tour, and discover 
+      the amazing destinations within this 130-million-year-old jungle.</p>
+    </section>
+
+    <!-- AUDIO dengan atribut controls dan loop -->
+    <section class="card">
+      <h3>Sounds of the Rainforest 🎧</h3>
+      <p>Immerse yourself in nature — press play to hear the jungle.</p>
+      
+      <audio controls loop>
+        <source src="media/audio/nature-sounds.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+      
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 DIIP 2414 Group Project | Media sources in Credits page</p>
+  </footer>
+
+</body>
+</html>
